@@ -1,6 +1,8 @@
 # 小鱼彩墨行动
 
-彩墨射击和英语词汇练习。[官网在线版](https://niannianweike.top/tools/xiaoyu-word-splash/)
+**[官网试玩](https://niannianweike.top/tools/xiaoyu-word-splash/)**
+
+彩墨射击和英语词汇练习。
 
 ## 本地运行
 
